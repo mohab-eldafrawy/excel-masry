@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohab-eldafrawy.github.io/excel-masry/sitemap.xml
