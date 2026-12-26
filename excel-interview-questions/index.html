@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أسئلة انترفيو إكسل وإجاباتها — ١٥ سؤال بالعربي</title>
+<meta name="description" content="١٥ سؤال انترفيو إكسل حقيقي بإجابات قصيرة، وكل سؤال بلينك تمرين عملي تعمل الفكرة بإيدك.">
+<link rel="canonical" href="https://mohab-eldafrawy.github.io/excel-masry/excel-interview-questions/">
+<meta property="og:title" content="أسئلة انترفيو إكسل وإجاباتها — ١٥ سؤال بالعربي">
+<meta property="og:description" content="١٥ سؤال انترفيو إكسل حقيقي بإجابات قصيرة، وكل سؤال بلينك تمرين عملي تعمل الفكرة بإيدك.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohab-eldafrawy.github.io/excel-masry/excel-interview-questions/">
+<meta property="og:site_name" content="إكسل بالمصري">
+<meta name="theme-color" content="#0b1220">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://mohab-eldafrawy.github.io/excel-masry/"}, {"@type": "ListItem", "position": 2, "name": "أسئلة انترفيو إكسل", "item": "https://mohab-eldafrawy.github.io/excel-masry/excel-interview-questions/"}]}</script>
+
+</head>
+<body>
+<header class="top"><a class="brand" href="../">إكسل <span>بالمصري</span></a>
+<a class="small" href="../excel-exercises/">كل التمارين</a></header>
+<div class="wrap">
+<div class="lead"><a href="../excel-exercises/">← كل التمارين</a> · انترفيو</div>
+<h1>أسئلة انترفيو إكسل وإجاباتها</h1>
+<p class="lead">١٥ سؤال بيتسألوا فعلًا في مقابلات المحاسبة والإدارة والداتا. كل سؤال وراه إجابة قصيرة، ولينك تمرين تعمل الفكرة بإيدك بدل ما تحفظها.</p>
+<div class="card"><h3>إزاي تجيب سعر صنف بالكود بدل ما تدوّر بإيدك؟</h3><p>بـ VLOOKUP (أو XLOOKUP في النسخ الجديدة): بتديله الكود، مدى القائمة مقفول بـ $، رقم العمود، و 0 أو FALSE عشان المطابقة بالظبط.</p><p style="margin-top:6px"><a href="../ex/vlookup-price/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إيه الفرق بين $A$1 و A1؟</h3><p>A1 بيتزحلق لما تسحب المعادلة (المرجع النسبي)، و $A$1 مقفول ما يتغيرش. $A1 يقفل العمود بس، و A$1 يقفل الصف بس.</p><p style="margin-top:6px"><a href="../ex/vlookup-price/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إمتى تستخدم SUMIF بدل SUM؟</h3><p>لما تجمع بأكشرط: تجمع مبيعات فرع واحد بس من جدول فيه كل الفروع. SUMIF(عمود الشرط، الشرط، عمود الأرقام).</p><p style="margin-top:6px"><a href="../ex/sumif-foroo3/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تحسب الضريبة ١٤٪ على فاتورة؟</h3><p>عمود للإجمالي قبل الضريبة (كمية × سعر)، وعمود للضريبة = الإجمالي × 14%، وعمود للإجمالي النهائي. والضريبة بتتحسب على الصافي بعد الخصم مش قبله.</p><p style="margin-top:6px"><a href="../ex/fatoura-dareeba/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إيه أحسن طريقة لخصم على عميل معين بس؟</h3><p>IF: لو نوع العميل «جملة» يبقى خصم ١٠٪، غير كده صفر. متكتبش الخصم بإيدك لكل سطر.</p><p style="margin-top:6px"><a href="../ex/khasm-wa-dareeba/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تعرف مرتب كل موظف بعد التأمينات؟</h3><p>الإجمالي = الأساسي + الحافز، والتأمينات نسبة من الأساسي بس، والصافي = الإجمالي - التأمينات.</p><p style="margin-top:6px"><a href="../ex/marateb-wa-hawafez/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تعمل عمولة متدرجة (٣٪ / ٢٪ / ١٪)؟</h3><p>IF متداخل: تشوف المبيعات أكبر من ١٠٠ ألف → ٣٪، غير كده تشوف أكبر من ٥٠ ألف → ٢٪، غير كده ١٪.</p><p style="margin-top:6px"><a href="../ex/amoula-motadariga/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تشيل المسافات الزيادة من الأسماء؟</h3><p>=TRIM(A2). ولو الأسماء جاية من نظام تاني فيها مسافات في النص، استخدم TRIM مع SUBSTITUTE.</p><p style="margin-top:6px"></p></div><div class="card"><h3>إزاي تحوّل رقم متخزن كنص لرقم حقيقي؟</h3><p>اضربه في ١ (=A2*1) أو استخدم VALUE. الأرقام المتخزنة كنص بتلخبط SUM وبتطلع صفر.</p><p style="margin-top:6px"></p></div><div class="card"><h3>إزاي تعرف نسبة التحصيل من العملاء؟</h3><p>المحصل ÷ المستحق، وتنسّقها كنسبة مئوية. وIF على النتيجة عشان تعرف مين متأخر.</p><p style="margin-top:6px"><a href="../ex/nesbet-tahseel/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تطابق كشف البنك مع الدفاتر؟</h3><p>عمود للفرق = البنك - الدفاتر، وIF يقول مطابق لو صفر، ومجموع الفروق في الآخر عشان تعرف حجم المشكلة.</p><p style="margin-top:6px"><a href="../ex/motabaka-bank/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تحسب القسط الشهري بفايدة؟</h3><p>المتبقي = السعر - المقدم، الفايدة = المتبقي × النسبة × عدد السنين، والقسط = (المتبقي + الفايدة) ÷ عدد الشهور.</p><p style="margin-top:6px"><a href="../ex/aqsat/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إيه الفرق بين COUNT و COUNTA؟</h3><p>COUNT بتعد الأرقام بس، و COUNTA بتعد أي خانة فيها حاجة حتى لو كلام. لعدد الأصناف بالأسماء استخدم COUNTA.</p><p style="margin-top:6px"><a href="../ex/makhzoon-ward-sader/">اعمله بإيدك ←</a></p></div><div class="card"><h3>إزاي تلاقي أعلى سعر أو متوسط الأسعار؟</h3><p>MAX و MIN و AVERAGE على المدى. ولو عايز اسم صاحب أعلى قيمة استخدم INDEX مع MATCH.</p><p style="margin-top:6px"></p></div><div class="card"><h3>إزاي تمنع أخطاء #N/A في التقارير؟</h3><p>غلّف البحث بـ IFERROR: =IFERROR(VLOOKUP(...),"مش موجود"). وده أنضف من إن التقرير يطلع مليان أخطاء.</p><p style="margin-top:6px"><a href="../ex/vlookup-price/">اعمله بإيدك ←</a></p></div>
+<div class="card"><h3>عايز تعرف مستواك بدل ما تحفظ؟</h3><p>امتحان عملي ٣٠ دقيقة بيحطك في ورقة شغل حقيقية ويقولك ضعفك فين.</p><a class="btn sm" href="../excel-practice-test/" style="margin-top:8px">افتح الامتحان</a></div>
+</div>
+<footer class="f">إكسل بالمصري — تمارين إكسل عملية بالمصري، بتشتغل في المتصفح من غير تحميل.<br>مش تابع لأي جهة حكومية، ومش بيبعت فواتير لأي منظومة.</footer>
+<script src="https://cdn.jsdelivr.net/npm/hyperformula@2.7.0/dist/hyperformula.full.min.js"></script>
+<script>if(!window.HyperFormula)document.write('<script src="https://unpkg.com/hyperformula@2.7.0/dist/hyperformula.full.min.js"><\/script>');</script>
+<script src="../assets/data.js"></script>
+<script src="../assets/exam.js"></script>
+<script src="../assets/app.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){ var b=document.body.getAttribute("data-page"); if(b==="exercise")EXLApp.bootExercise(window.EXL.exercises.filter(function(e){return e.slug===document.body.getAttribute("data-slug");})[0]); if(b==="exam")EXLApp.bootExam(); if(b==="home"||b==="hub")EXLApp.renderIndex(); });</script>
+</body></html>
