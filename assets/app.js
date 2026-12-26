@@ -109,7 +109,19 @@ function commit(){
     td.textContent=raw===""?"":fmt(v);
     td.classList.toggle("filled",raw!=="");
   }
+  refreshCells();
   saveDraft();
+}
+function refreshCells(){
+  if(!cur) return;
+  cur.ex.tasks.forEach(function(t){
+    var td=document.querySelector('td[data-cell="'+t.cell+'"]');
+    if(!td) return;
+    var raw=user[t.cell];
+    td.textContent = raw ? fmt(cellVal(t._c,t._r)) : "";
+    td.classList.toggle("filled", !!raw);
+    td.classList.remove("right"); td.classList.remove("wrong");
+  });
 }
 function saveDraft(){
   if(!cur) return;
