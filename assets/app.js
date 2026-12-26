@@ -162,11 +162,11 @@ function checkTask(t){
       if(Math.abs(n-s)<0.011 && Math.abs(exp-pr)<0.011) return {ok:false,msg:"❌ "+label+": جمعت الخانتين بدل ما تضربهم. المطلوب × مش +."};
       if(Math.abs(n-pr)<0.011 && Math.abs(exp-s)<0.011) return {ok:false,msg:"❌ "+label+": ضربت بدل ما تجمع. المطلوب + مش ×."};
     }
-    return {ok:false,msg:"❌ "+label+": النتيجة غلط ("+fmt(n)+" بدل "+fmt(exp)+"). "+t.why};
+    return {ok:false,msg:"❌ "+label+": النتيجة اللي طلعت "+fmt(n)+"، والصح "+fmt(exp)+". "+t.why};
   }
   var sv=String(v).trim();
   if(sv===String(exp).trim()) return {ok:true,msg:"✅ "+label+": صح."};
-  return {ok:false,msg:"❌ "+label+": طلعت «"+sv+"» بدل «"+exp+"». "+t.why};
+  return {ok:false,msg:"❌ "+label+": طلعت «"+sv+"»، والصح «"+exp+"». "+t.why};
 }
 function runCheck(){
   if(!cur) return;
