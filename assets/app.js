@@ -9,7 +9,7 @@ function save(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} 
 function progress(){ return load(LS_P,{}); }
 function unlocked(){ var c=load(LS_U,""); return !!c && validCode(c); }
 
-function hash32(str){ var h=2166136261; for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=(h*16777619)>>>0; } return h>>>0; }
+function hash32(str){ var h=2166136261; for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619)>>>0; } return h>>>0; }
 var ALPHA="23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
 function validCode(raw){
   var c=String(raw||"").toUpperCase().replace(/[^A-Z0-9]/g,"");
